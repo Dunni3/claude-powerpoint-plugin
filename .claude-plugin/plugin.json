@@ -1,0 +1,12 @@
+{
+  "name": "powerpoint",
+  "version": "1.0.0",
+  "description": "Create and edit PowerPoint presentations using python-pptx",
+  "author": {
+    "name": "Ian Dunn",
+    "url": "https://github.com/dunni3"
+  },
+  "repository": "https://github.com/dunni3/claude-powerpoint-plugin",
+  "license": "MIT",
+  "keywords": ["powerpoint", "pptx", "presentations", "slides"]
+}
